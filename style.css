@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80);
+    background-size: cover;
+    background-position: center;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background-color: grey;
+    width: 600px;
+    border-radius: 50px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 20px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 8px;
+    flex: 1;
+}
+
+.display-container {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.display-label {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    color: #333;
+}
+
+.display-label:first-child {
+    margin-top: 0;
+}
+
+.display {
+    width: 80%;
+    height: 50px;
+    border-radius: 80px;
+    font-size: 14px;
+    text-align: right;
+    padding: 8px;
+    border: 2px solid #333;
+    background-color: white;
+    margin-bottom: 5px;
+}
+
+.btn {
+    height: 50px;
+    font-size: 16px;
+    border: 1px solid #999;
+    border-radius: 180px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+}
+
+.btn:hover {
+    background-color: grey;
+}
+
+.number {
+    background-color: white;
+}
+
+.number:hover {
+    background-color: grey;
+}
+
+.operator {
+    background-color: black;
+    color: white;
+}
+
+.operator:hover {
+    background-color: grey;
+}
+
+.clear {
+    background-color: red;
+    color: white;
+}
+
+.clear:hover {
+    background-color: orange;
+}
+
+.equals {
+    background-color: green;
+    color: white;
+    grid-column: span 2; /* Make equals button span 2 columns */
+}
+
+.equals:hover {
+    background-color: #9bd219;
+}
+
+.parenthesis {
+    background-color: black;
+    color: white;
+}
+
+.parenthesis:hover {
+    background-color: grey;
+}
